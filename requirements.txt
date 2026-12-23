@@ -15,7 +15,7 @@ pillow==9.4.0
 psutil==5.9.4
 pymongo[srv]==4.11.1
 python-decouple
-python-dotenv==0.21.1
+python-dotenv==1.2.2
 pyshorteners
 pyromod
 pytz
