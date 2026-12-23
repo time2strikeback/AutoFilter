@@ -8,7 +8,7 @@ dnspython==2.3.0
 ffmpeg-python>=0.2.0
 httpx[http2]
 jinja2
-marshmallow==3.26.1
+marshmallow==3.26.2
 motor==3.7.0
 numPy
 pillow==9.4.0
